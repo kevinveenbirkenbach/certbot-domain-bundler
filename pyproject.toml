@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "certbundle"
-version = "0.0.0"
+version = "1.0.0"
 description = "Request grouped SAN certificates through Certbot."
 readme = "README.md"
 requires-python = ">=3.10"
